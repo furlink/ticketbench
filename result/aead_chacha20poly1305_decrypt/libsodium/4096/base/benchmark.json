@@ -1,0 +1,1 @@
+{"group_id":"aead/chacha20poly1305/decrypt","function_id":"libsodium","value_str":"4096","throughput":null,"full_id":"aead/chacha20poly1305/decrypt/libsodium/4096","directory_name":"aead_chacha20poly1305_decrypt/libsodium/4096","title":"aead/chacha20poly1305/decrypt/libsodium/4096"}

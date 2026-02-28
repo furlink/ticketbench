@@ -1,0 +1,1 @@
+{"group_id":"aead/chacha20poly1305/decrypt","function_id":"openssl","value_str":"1024","throughput":null,"full_id":"aead/chacha20poly1305/decrypt/openssl/1024","directory_name":"aead_chacha20poly1305_decrypt/openssl/1024","title":"aead/chacha20poly1305/decrypt/openssl/1024"}
